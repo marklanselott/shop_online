@@ -1,0 +1,5 @@
+[[pages]]
+path = "scenes/home/main.py"
+name = "Головна"
+icon = "🏠"
+url_path = "home"
